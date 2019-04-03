@@ -19,6 +19,8 @@ https://docs.rs/serde_osc/latest/serde_osc/, https://github.com/Wallacoloo/serde
 
 https://docs.rs/osc_address/latest/osc_address/, https://github.com/Wallacoloo/osc_address
 
+Puredata/ZenGarden clone (WIP): https://github.com/NeoBirth/PureZen
+
 ## Lock-free Queues
 
 https://github.com/raphlinus/synthesizer-io/blob/master/synthesizer-io-core/src/queue.rs
