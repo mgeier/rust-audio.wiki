@@ -23,6 +23,8 @@ https://docs.rs/osc_address/latest/osc_address/, https://github.com/Wallacoloo/o
 
 https://github.com/raphlinus/synthesizer-io/blob/master/synthesizer-io-core/src/queue.rs
 
+https://github.com/crossbeam-rs/crossbeam/pull/338
+
 # Blog/Forum Posts:
 
 https://www.reddit.com/r/rust/comments/aua2tb/rust_2019_rust_audio/
