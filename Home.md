@@ -21,6 +21,14 @@ https://docs.rs/osc_address/latest/osc_address/, https://github.com/Wallacoloo/o
 
 Puredata/ZenGarden clone (WIP): https://github.com/NeoBirth/PureZen
 
+## Playback/Recording
+
+Cross-platform audio I/O library in pure Rust: https://github.com/tomaka/cpal
+
+https://github.com/RustAudio/rust-jack
+
+https://github.com/RustAudio/rust-portaudio
+
 ## Audio Files
 
 WAV encoding and decoding: https://github.com/ruuda/hound
