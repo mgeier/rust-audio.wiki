@@ -21,6 +21,18 @@ https://docs.rs/osc_address/latest/osc_address/, https://github.com/Wallacoloo/o
 
 Puredata/ZenGarden clone (WIP): https://github.com/NeoBirth/PureZen
 
+## Audio Files
+
+WAV encoding and decoding: https://github.com/ruuda/hound
+
+FLAC decoder: https://github.com/ruuda/claxon
+
+Vorbis decoder: https://github.com/RustAudio/lewton
+
+MP3 decoder: https://github.com/lieff/minimp3
+
+All of the above + playback with `cpal`: https://github.com/tomaka/rodio
+
 ## Lock-free Queues
 
 https://github.com/raphlinus/synthesizer-io/blob/master/synthesizer-io-core/src/queue.rs
