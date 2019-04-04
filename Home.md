@@ -49,6 +49,6 @@ https://github.com/crossbeam-rs/crossbeam/pull/338
 
 # Blog/Forum Posts:
 
-https://www.reddit.com/r/rust/comments/aua2tb/rust_2019_rust_audio/
+Rust 2019: Rust Audio: https://www.reddit.com/r/rust/comments/aua2tb/rust_2019_rust_audio/
 
-https://synthesize.rs/nov-2018-talk/
+Fearless Low-Latency Audio Synthesis: https://synthesize.rs/nov-2018-talk/
