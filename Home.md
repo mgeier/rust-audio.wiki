@@ -21,6 +21,14 @@ https://docs.rs/osc_address/latest/osc_address/, https://github.com/Wallacoloo/o
 
 Puredata/ZenGarden clone (WIP): https://github.com/NeoBirth/PureZen
 
+## Basic Signal Infrastructure
+
+https://docs.rs/sample/latest/sample/index.html, https://github.com/RustAudio/sample
+
+https://docs.rs/basic_dsp/latest/basic_dsp/
+
+https://docs.rs/basic_dsp_vector/latest/basic_dsp_vector/, https://github.com/liebharc/basic_dsp
+
 ## Playback/Recording
 
 Cross-platform audio I/O library in pure Rust: https://github.com/tomaka/cpal
@@ -46,6 +54,16 @@ All of the above + playback with `cpal`: https://github.com/tomaka/rodio
 https://github.com/raphlinus/synthesizer-io/blob/master/synthesizer-io-core/src/queue.rs
 
 https://github.com/crossbeam-rs/crossbeam/pull/338
+
+## Sampling Rate Conversion
+
+https://docs.rs/sample/latest/sample/interpolate/index.html
+
+https://docs.rs/basic_dsp_vector/latest/basic_dsp_vector/trait.InterpolationOps.html
+
+https://docs.rs/libresample/latest/libresample/struct.Resample.html
+
+https://lrbalt.github.io/libsoxr-rs/libsoxr/, https://github.com/lrbalt/libsoxr-rs
 
 # Blog/Forum Posts:
 
