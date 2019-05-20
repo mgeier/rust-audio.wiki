@@ -61,9 +61,13 @@ https://docs.rs/sample/latest/sample/interpolate/index.html
 
 https://docs.rs/basic_dsp_vector/latest/basic_dsp_vector/trait.InterpolationOps.html
 
-https://docs.rs/libresample/latest/libresample/struct.Resample.html
-
 https://lrbalt.github.io/libsoxr-rs/libsoxr/, https://github.com/lrbalt/libsoxr-rs
+
+https://docs.rs/samplerate/0.2.0/samplerate/samplerate/struct.Samplerate.html
+
+https://github.com/suhr/resample
+
+https://docs.rs/libresample/latest/libresample/struct.Resample.html
 
 # Blog/Forum Posts:
 
