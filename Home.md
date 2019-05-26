@@ -74,3 +74,5 @@ https://docs.rs/libresample/latest/libresample/struct.Resample.html
 Rust 2019: Rust Audio: https://www.reddit.com/r/rust/comments/aua2tb/rust_2019_rust_audio/
 
 Fearless Low-Latency Audio Synthesis: https://synthesize.rs/nov-2018-talk/
+
+Rust for C++ programmers: https://github.com/nrc/r4cppp
