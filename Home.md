@@ -71,6 +71,10 @@ https://github.com/suhr/resample
 
 https://docs.rs/libresample/latest/libresample/struct.Resample.html
 
+## WebAssembly - WASM
+
+https://github.com/the-drunk-coder/ruffbox
+
 # Blog/Forum Posts:
 
 Rust 2019: Rust Audio: https://www.reddit.com/r/rust/comments/aua2tb/rust_2019_rust_audio/
