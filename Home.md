@@ -51,6 +51,9 @@ MP3 decoder: https://github.com/lieff/minimp3
 
 All of the above + playback with `cpal`: https://github.com/tomaka/rodio
 
+Pure Rust multimedia format demuxing, tag reading, and audio decoding library:
+https://github.com/pdeljanov/Sonata
+
 ## Lock-free Queues
 
 https://github.com/raphlinus/synthesizer-io/blob/master/synthesizer-io-core/src/queue.rs
