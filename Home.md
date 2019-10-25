@@ -85,3 +85,11 @@ Rust 2019: Rust Audio: https://www.reddit.com/r/rust/comments/aua2tb/rust_2019_r
 Fearless Low-Latency Audio Synthesis: https://synthesize.rs/nov-2018-talk/
 
 Rust for C++ programmers: https://github.com/nrc/r4cppp
+
+# Optimization
+
+https://www.reidatcheson.com/hpc/architecture/performance/rust/c++/2019/10/19/measure-cache.html
+
+https://gist.github.com/jFransham/369a86eff00e5f280ed25121454acec1
+
+https://paulcavallaro.com/blog/common-systems-programming-optimizations-tricks/
