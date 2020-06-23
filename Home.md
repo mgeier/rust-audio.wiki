@@ -86,6 +86,8 @@ Fearless Low-Latency Audio Synthesis: https://synthesize.rs/nov-2018-talk/
 
 Rust for C++ programmers: https://github.com/nrc/r4cppp
 
+https://deterministic.space/high-performance-rust.html
+
 # Optimization
 
 https://www.reidatcheson.com/hpc/architecture/performance/rust/c++/2019/10/19/measure-cache.html
