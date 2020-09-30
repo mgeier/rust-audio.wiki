@@ -88,6 +88,12 @@ Rust for C++ programmers: https://github.com/nrc/r4cppp
 
 https://deterministic.space/high-performance-rust.html
 
+https://coaxion.net/blog/2020/09/porting-ebu-r128-audio-loudness-analysis-from-c-to-rust/
+
+https://coaxion.net/blog/2020/09/porting-ebu-r128-audio-loudness-analysis-from-c-to-rust-porting-details/
+
+https://jneem.github.io/nnnoiseless/
+
 # Optimization
 
 https://www.reidatcheson.com/hpc/architecture/performance/rust/c++/2019/10/19/measure-cache.html
