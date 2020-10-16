@@ -94,6 +94,8 @@ https://coaxion.net/blog/2020/09/porting-ebu-r128-audio-loudness-analysis-from-c
 
 https://jneem.github.io/nnnoiseless/
 
+Learn Rust the Dangerous Way: http://cliffle.com/p/dangerust/
+
 # Optimization
 
 https://www.reidatcheson.com/hpc/architecture/performance/rust/c++/2019/10/19/measure-cache.html
