@@ -104,6 +104,12 @@ https://gist.github.com/jFransham/369a86eff00e5f280ed25121454acec1
 
 https://paulcavallaro.com/blog/common-systems-programming-optimizations-tricks/
 
+Benchmarks for comparison with C libraries:
+
+https://github.com/sharkdp/hyperfine
+
+https://github.com/google/benchmark
+
 # Using C Libraries
 
 https://medium.com/dwelo-r-d/using-c-libraries-in-rust-13961948c72a
