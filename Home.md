@@ -2,6 +2,8 @@ https://areweaudioyet.com/
 
 https://rust.audio/
 
+https://github.com/chris-zen/hero-studio/wiki
+
 # Communities
 
 https://github.com/RustAudio
