@@ -106,6 +106,8 @@ https://gist.github.com/jFransham/369a86eff00e5f280ed25121454acec1
 
 https://paulcavallaro.com/blog/common-systems-programming-optimizations-tricks/
 
+https://parallel-rust-cpp.github.io/
+
 Benchmarks for comparison with C libraries:
 
 https://github.com/sharkdp/hyperfine
