@@ -98,6 +98,12 @@ https://jneem.github.io/nnnoiseless/
 
 Learn Rust the Dangerous Way: http://cliffle.com/p/dangerust/
 
+# Papers
+
+Will Crichton:
+The Usability of Ownership
+https://arxiv.org/abs/2011.06171
+
 # Optimization
 
 https://www.reidatcheson.com/hpc/architecture/performance/rust/c++/2019/10/19/measure-cache.html
