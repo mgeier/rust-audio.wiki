@@ -2,6 +2,8 @@ https://areweaudioyet.com/
 
 https://rust.audio/
 
+https://rust-audio.discourse.group/t/useful-links-for-dsp-and-audio-programming
+
 https://github.com/chris-zen/hero-studio/wiki
 
 # Communities
