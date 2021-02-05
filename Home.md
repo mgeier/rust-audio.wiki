@@ -27,6 +27,8 @@ https://docs.rs/osc_address/latest/osc_address/, https://github.com/Wallacoloo/o
 
 Puredata/ZenGarden clone (WIP): https://github.com/NeoBirth/PureZen
 
+https://crates.io/crates/twang
+
 ## Basic Signal Infrastructure
 
 https://docs.rs/sample/latest/sample/index.html, https://github.com/RustAudio/sample
@@ -35,6 +37,8 @@ https://docs.rs/basic_dsp/latest/basic_dsp/
 
 https://docs.rs/basic_dsp_vector/latest/basic_dsp_vector/, https://github.com/liebharc/basic_dsp
 
+https://crates.io/crates/fon
+
 ## Playback/Recording
 
 Cross-platform audio I/O library in pure Rust: https://github.com/tomaka/cpal
@@ -42,6 +46,8 @@ Cross-platform audio I/O library in pure Rust: https://github.com/tomaka/cpal
 https://github.com/RustAudio/rust-jack
 
 https://github.com/RustAudio/rust-portaudio
+
+https://crates.io/crates/wavy
 
 ## Audio Files
 
