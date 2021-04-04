@@ -84,6 +84,10 @@ https://github.com/suhr/resample
 
 https://docs.rs/libresample/latest/libresample/struct.Resample.html
 
+## FFT
+
+https://github.com/termoshtt/fft-bench
+
 ## WebAssembly - WASM
 
 https://github.com/the-drunk-coder/ruffbox
