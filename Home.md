@@ -49,6 +49,8 @@ https://github.com/RustAudio/rust-portaudio
 
 https://crates.io/crates/wavy
 
+https://github.com/mrDIMAS/rg3d/tree/master/rg3d-sound
+
 ## Audio Files
 
 WAV encoding and decoding: https://github.com/ruuda/hound
