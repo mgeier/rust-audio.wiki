@@ -92,6 +92,10 @@ https://github.com/termoshtt/fft-bench
 
 https://github.com/the-drunk-coder/ruffbox
 
+## Reverb
+
+https://github.com/padenot/fdn-reverb
+
 # Blog/Forum Posts:
 
 Rust 2019: Rust Audio: https://www.reddit.com/r/rust/comments/aua2tb/rust_2019_rust_audio/
